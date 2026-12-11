@@ -144,15 +144,6 @@ const INITIAL_TRANSACTIONS = [
   },
 ];
 
-const RANDOM_DEMO_EXPENSES = [
-  { title: 'Swiggy Instamart Groceries', amount: 890, category: 'food' },
-  { title: 'Shell V-Power Fuel Refill', amount: 1850, category: 'transport' },
-  { title: 'Amazon Gadget Accessories', amount: 1499, category: 'shopping' },
-  { title: 'Spotify & Netflix Bundle', amount: 649, category: 'entertainment' },
-  { title: 'Mahanagar Piped Gas Bill', amount: 1120, category: 'bills' },
-  { title: 'Blue Tokai Specialty Coffee', amount: 340, category: 'food' },
-];
-
 export default function App() {
   // Bottom Footer Navigation Tab: 'transactions' | 'analysis' | 'add'
   const [activeTab, setActiveTab] = useState('transactions');
@@ -399,10 +390,7 @@ export default function App() {
   };
 
   const handleAddRandomExpense = () => {
-    const sample =
-      RANDOM_DEMO_EXPENSES[
-        Math.floor(Math.random() * RANDOM_DEMO_EXPENSES.length)
-      ];
+    
     const newTx = {
       id: `tx-${Date.now()}`,
       title: sample.title,
@@ -497,9 +485,8 @@ export default function App() {
             onClick={handleAddRandomExpense}
             className="px-3 py-2 rounded-xl bg-gradient-to-r from-orange-500/20 to-rose-500/20 hover:from-orange-500/30 hover:to-rose-500/30 active:scale-95 border border-rose-500/40 text-rose-200 text-xs font-bold flex items-center gap-1.5 transition-all"
           >
-            <Plus className="w-3.5 h-3.5 text-rose-400" />
-            <span className="hidden sm:inline">+ Demo Expense</span>
-            <span className="sm:hidden">+ Demo</span>
+            <span className="hidden sm:inline">Made with Care❤️</span>
+            <span className="sm:hidden"></span>
           </button>
         </div>
       </header>
